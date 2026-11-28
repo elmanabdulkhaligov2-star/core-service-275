@@ -1,0 +1,13 @@
+
+{
+  "name": "core-service-27",
+  "version": "1.0.0",
+  "description": "Slime event bridge",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "ws": "^8.18.0"
+  }
+}
